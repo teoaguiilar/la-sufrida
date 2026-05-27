@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta · La SuFrida · Restaurante Mexicano · Murcia</title>
+  <meta name="description" content="Carta de La SuFrida: tacos, burritos, enchiladas, entrantes, carnes, postres, bebidas y menú del día." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <svg id="cursor-chile" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <path d="M7 9 Q5 6 7 4 Q11 3 13 7 L16 12 Q23 16 25 25 Q26 30 19 30 Q12 30 8 23 Q4 15 7 9 Z" fill="#D42B2B"/>
+    <path d="M7 9 Q5 6 7 4 Q11 3 13 7 L13 10 Q9 10 7 9 Z" fill="#2D6A1F"/>
+  </svg>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">LA SUFRIDA</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="carta.html" class="active">Carta</a>
+        <a href="index.html#reservas">Reservas</a>
+        <a href="index.html#horarios">Horarios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+      <a href="tel:652566050" class="header-phone">652 566 050</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO CARTA -->
+  <section class="carta-hero">
+    <h1>LA CARTA</h1><br/>
+    <p>Todo el sabor de México, hecho con alma</p>
+  </section>
+
+  <!-- TABS -->
+  <div class="tabs-wrap">
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-target="tacos" data-color="rojo">🌮 Tacos</button>
+      <button class="tab" data-target="burritos" data-color="verde">🌯 Burritos</button>
+      <button class="tab" data-target="enchiladas" data-color="naranja">🫔 Enchiladas</button>
+      <button class="tab" data-target="entrantes" data-color="morado">🥑 Entrantes</button>
+      <button class="tab" data-target="carnes" data-color="amarillo">🍖 Carnes</button>
+      <button class="tab" data-target="postres" data-color="rojo">🍰 Postres</button>
+      <button class="tab" data-target="bebidas" data-color="verde">🍹 Bebidas</button>
+      <button class="tab" data-target="menu-dia" data-color="amarillo">🍽️ Menú del día</button>
+    </div>
+  </div>
+
+  <!-- CONTENIDO -->
+  <main class="carta-content">
+
+    <section class="carta-section" id="tacos">
+      <h2>🌮 TACOS</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Taco de carnitas</span><span class="dish-dots"></span><span class="dish-price">3,50€</span></div>
+      <div class="dish"><span class="dish-name">Taco al pastor</span><span class="dish-dots"></span><span class="dish-price">3,50€</span></div>
+      <div class="dish"><span class="dish-name">Taco de barbacoa</span><span class="dish-dots"></span><span class="dish-price">3,50€</span></div>
+      <div class="dish"><span class="dish-name">Taco de pollo</span><span class="dish-dots"></span><span class="dish-price">3,00€</span></div>
+      <div class="dish"><span class="dish-name">Taco vegetal</span><span class="dish-dots"></span><span class="dish-price">3,00€</span></div>
+    </section>
+
+    <section class="carta-section" id="burritos">
+      <h2>🌯 BURRITOS</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Burrito de carnitas</span><span class="dish-dots"></span><span class="dish-price">10€</span></div>
+      <div class="dish"><span class="dish-name">Burrito de pollo</span><span class="dish-dots"></span><span class="dish-price">9€</span></div>
+      <div class="dish"><span class="dish-name">Burrito vegetal</span><span class="dish-dots"></span><span class="dish-price">8,50€</span></div>
+    </section>
+
+    <section class="carta-section" id="enchiladas">
+      <h2>🫔 ENCHILADAS</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Enchiladas verdes</span><span class="dish-dots"></span><span class="dish-price">11€</span></div>
+      <div class="dish"><span class="dish-name">Enchiladas rojas</span><span class="dish-dots"></span><span class="dish-price">11€</span></div>
+      <div class="dish"><span class="dish-name">Enchiladas mole</span><span class="dish-dots"></span><span class="dish-price">12€</span></div>
+    </section>
+
+    <section class="carta-section" id="entrantes">
+      <h2>🥑 ENTRANTES</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Guacamole casero</span><span class="dish-dots"></span><span class="dish-price">7€</span></div>
+      <div class="dish"><span class="dish-name">Nachos con salsas</span><span class="dish-dots"></span><span class="dish-price">6€</span></div>
+      <div class="dish"><span class="dish-name">Quesadillas</span><span class="dish-dots"></span><span class="dish-price">8€</span></div>
+      <div class="dish"><span class="dish-name">Elote a la brasa</span><span class="dish-dots"></span><span class="dish-price">5€</span></div>
+    </section>
+
+    <section class="carta-section" id="carnes">
+      <h2>🍖 CARNES</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Fajitas de res</span><span class="dish-dots"></span><span class="dish-price">14€</span></div>
+      <div class="dish"><span class="dish-name">Fajitas de pollo</span><span class="dish-dots"></span><span class="dish-price">13€</span></div>
+      <div class="dish"><span class="dish-name">Costillas BBQ mexicanas</span><span class="dish-dots"></span><span class="dish-price">16€</span></div>
+    </section>
+
+    <section class="carta-section" id="postres">
+      <h2>🍰 POSTRES</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Churros con chocolate</span><span class="dish-dots"></span><span class="dish-price">5€</span></div>
+      <div class="dish"><span class="dish-name">Flan mexicano</span><span class="dish-dots"></span><span class="dish-price">4€</span></div>
+      <div class="dish"><span class="dish-name">Tres leches</span><span class="dish-dots"></span><span class="dish-price">5€</span></div>
+    </section>
+
+    <section class="carta-section" id="bebidas">
+      <h2>🍹 BEBIDAS</h2>
+      <!-- EDITAR: -->
+      <div class="dish"><span class="dish-name">Margarita clásica</span><span class="dish-dots"></span><span class="dish-price">8€</span></div>
+      <div class="dish"><span class="dish-name">Michelada</span><span class="dish-dots"></span><span class="dish-price">6€</span></div>
+      <div class="dish"><span class="dish-name">Agua de jamaica</span><span class="dish-dots"></span><span class="dish-price">3€</span></div>
+      <div class="dish"><span class="dish-name">Horchata</span><span class="dish-dots"></span><span class="dish-price">3€</span></div>
+      <div class="dish"><span class="dish-name">Cerveza mexicana</span><span class="dish-dots"></span><span class="dish-price">4€</span></div>
+    </section>
+
+    <section class="carta-section" id="menu-dia">
+      <h2>🍽️ MENÚ DEL DÍA</h2>
+      <div class="menu-dia-box">
+        <p style="font-family: var(--font-display); font-size: 22px; letter-spacing: 0.15em;">TODOS LOS DÍAS</p>
+        <!-- EDITAR precio -->
+        <div class="precio">13€</div>
+        <p>Primero + Segundo + Postre + Bebida</p>
+        <p style="margin-top: 12px; font-size: 14px; opacity: 0.75;">Pregunta al camarero por los platos del día</p>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="tel:652566050" class="floating-cta">📞 LLAMAR · 652 566 050</a>
+
+  <footer class="site-footer">
+    <div class="footer-watermark">LA SUFRIDA</div>
+    <div class="footer-inner">
+      <div class="footer-logo">LA SUFRIDA</div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#reservas">Reservas</a>
+        <a href="index.html#horarios">Horarios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </div>
+      <p class="footer-copy">© 2026 La SuFrida · Restaurante Mexicano · Murcia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La SuFrida · Restaurante Mexicano · Murcia</title>
+  <meta name="description" content="La SuFrida — Cocina mexicana auténtica en Murcia. Tacos, burritos, enchiladas y mucho más. Reserva tu mesa." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       INTRO — MARACAS GIGANTES
+       ============================================ -->
+  <div id="intro-screen" aria-hidden="true">
+    <!-- Maraca izquierda -->
+    <svg id="maraca-left" class="maraca" viewBox="0 0 300 700" xmlns="http://www.w3.org/2000/svg">
+      <!-- Mango con franjas -->
+      <rect x="125" y="500" width="50" height="180" rx="6" fill="#D42B2B"/>
+      <rect x="125" y="540" width="50" height="30" fill="#2D6A1F"/>
+      <rect x="125" y="600" width="50" height="30" fill="#F5C518"/>
+      <rect x="125" y="660" width="50" height="20" fill="#0D0008"/>
+      <!-- Cuello -->
+      <rect x="135" y="420" width="30" height="80" fill="#2D6A1F"/>
+      <!-- Cabeza -->
+      <circle cx="150" cy="220" r="200" fill="#F5C518"/>
+      <!-- Patrón rombos -->
+      <g fill="#D42B2B" opacity="0.85">
+        <path d="M150 60 L170 90 L150 120 L130 90 Z"/>
+        <path d="M80 150 L100 180 L80 210 L60 180 Z"/>
+        <path d="M220 150 L240 180 L220 210 L200 180 Z"/>
+        <path d="M150 280 L170 310 L150 340 L130 310 Z"/>
+        <path d="M70 320 L90 350 L70 380 L50 350 Z"/>
+        <path d="M230 320 L250 350 L230 380 L210 350 Z"/>
+      </g>
+      <!-- Flores -->
+      <g fill="#2D6A1F">
+        <circle cx="100" cy="240" r="14"/>
+        <circle cx="200" cy="240" r="14"/>
+        <circle cx="150" cy="180" r="14"/>
+      </g>
+      <g fill="#FFF8E7">
+        <circle cx="100" cy="240" r="6"/>
+        <circle cx="200" cy="240" r="6"/>
+        <circle cx="150" cy="180" r="6"/>
+      </g>
+      <!-- Líneas curvas decorativas -->
+      <g stroke="#D42B2B" stroke-width="3" fill="none" opacity="0.7">
+        <path d="M40 220 Q150 290 260 220"/>
+        <path d="M50 280 Q150 340 250 280"/>
+      </g>
+      <!-- Puntitos -->
+      <g fill="#2D6A1F">
+        <circle cx="60" cy="100" r="4"/>
+        <circle cx="240" cy="100" r="4"/>
+        <circle cx="40" cy="180" r="4"/>
+        <circle cx="260" cy="180" r="4"/>
+        <circle cx="40" cy="260" r="4"/>
+        <circle cx="260" cy="260" r="4"/>
+        <circle cx="120" cy="380" r="4"/>
+        <circle cx="180" cy="380" r="4"/>
+      </g>
+    </svg>
+
+    <!-- Maraca derecha (misma estructura) -->
+    <svg id="maraca-right" class="maraca" viewBox="0 0 300 700" xmlns="http://www.w3.org/2000/svg">
+      <rect x="125" y="500" width="50" height="180" rx="6" fill="#D42B2B"/>
+      <rect x="125" y="540" width="50" height="30" fill="#2D6A1F"/>
+      <rect x="125" y="600" width="50" height="30" fill="#F5C518"/>
+      <rect x="125" y="660" width="50" height="20" fill="#0D0008"/>
+      <rect x="135" y="420" width="30" height="80" fill="#2D6A1F"/>
+      <circle cx="150" cy="220" r="200" fill="#F5C518"/>
+      <g fill="#D42B2B" opacity="0.85">
+        <path d="M150 60 L170 90 L150 120 L130 90 Z"/>
+        <path d="M80 150 L100 180 L80 210 L60 180 Z"/>
+        <path d="M220 150 L240 180 L220 210 L200 180 Z"/>
+        <path d="M150 280 L170 310 L150 340 L130 310 Z"/>
+        <path d="M70 320 L90 350 L70 380 L50 350 Z"/>
+        <path d="M230 320 L250 350 L230 380 L210 350 Z"/>
+      </g>
+      <g fill="#2D6A1F">
+        <circle cx="100" cy="240" r="14"/>
+        <circle cx="200" cy="240" r="14"/>
+        <circle cx="150" cy="180" r="14"/>
+      </g>
+      <g fill="#FFF8E7">
+        <circle cx="100" cy="240" r="6"/>
+        <circle cx="200" cy="240" r="6"/>
+        <circle cx="150" cy="180" r="6"/>
+      </g>
+      <g stroke="#D42B2B" stroke-width="3" fill="none" opacity="0.7">
+        <path d="M40 220 Q150 290 260 220"/>
+        <path d="M50 280 Q150 340 250 280"/>
+      </g>
+      <g fill="#2D6A1F">
+        <circle cx="60" cy="100" r="4"/>
+        <circle cx="240" cy="100" r="4"/>
+        <circle cx="40" cy="180" r="4"/>
+        <circle cx="260" cy="180" r="4"/>
+        <circle cx="40" cy="260" r="4"/>
+        <circle cx="260" cy="260" r="4"/>
+        <circle cx="120" cy="380" r="4"/>
+        <circle cx="180" cy="380" r="4"/>
+      </g>
+    </svg>
+
+    <div class="intro-text">
+      <h2>LA SUFRIDA</h2>
+      <p>Toca para entrar</p>
+      <div class="touch-icon">👆</div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       CURSOR
+       ============================================ -->
+  <svg id="cursor-chile" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <path d="M7 9 Q5 6 7 4 Q11 3 13 7 L16 12 Q23 16 25 25 Q26 30 19 30 Q12 30 8 23 Q4 15 7 9 Z" fill="#D42B2B"/>
+    <path d="M7 9 Q5 6 7 4 Q11 3 13 7 L13 10 Q9 10 7 9 Z" fill="#2D6A1F"/>
+    <ellipse cx="14" cy="18" rx="2" ry="4" fill="#F5C518" opacity="0.4"/>
+  </svg>
+
+  <!-- ============================================
+       HEADER
+       ============================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">LA SUFRIDA</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="carta.html">Carta</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="tel:652566050" class="header-phone">652 566 050</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO — EXPLOSIÓN TIPOGRÁFICA
+       ============================================ -->
+  <section class="hero">
+    <span class="hero-element hero-la" data-speed="0.2">LA</span>
+    <span class="hero-element hero-su" data-speed="0.5">SU</span>
+    <span class="hero-element hero-frida" data-speed="0.8">FRIDA</span>
+    <span class="hero-element hero-restaurant" data-speed="1.2">RESTAURANTE MEXICANO</span>
+
+    <!-- Catrina detallada -->
+    <svg class="hero-catrina" id="heroCatrina" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" data-speed="0.3">
+      <!-- Flores arriba -->
+      <g>
+        <circle cx="120" cy="55" r="28" fill="#D42B2B"/>
+        <circle cx="120" cy="55" r="14" fill="#F5C518"/>
+        <circle cx="120" cy="55" r="6" fill="#0D0008"/>
+        <circle cx="200" cy="30" r="32" fill="#F5C518"/>
+        <circle cx="200" cy="30" r="18" fill="#E8710A"/>
+        <circle cx="200" cy="30" r="6" fill="#0D0008"/>
+        <circle cx="280" cy="55" r="28" fill="#D42B2B"/>
+        <circle cx="280" cy="55" r="14" fill="#F5C518"/>
+        <circle cx="280" cy="55" r="6" fill="#0D0008"/>
+      </g>
+      <!-- Hojas -->
+      <g fill="#2D6A1F">
+        <path d="M90 70 Q60 60 50 80 Q70 95 90 90 Z"/>
+        <path d="M310 70 Q340 60 350 80 Q330 95 310 90 Z"/>
+        <path d="M160 20 Q140 5 130 25 Q150 35 160 30 Z"/>
+        <path d="M240 20 Q260 5 270 25 Q250 35 240 30 Z"/>
+      </g>
+      <!-- Cara -->
+      <ellipse cx="200" cy="250" rx="135" ry="170" fill="#FFF8E7" stroke="#0D0008" stroke-width="3"/>
+      <!-- Ojos -->
+      <ellipse cx="150" cy="225" rx="32" ry="36" fill="#0D0008"/>
+      <ellipse cx="250" cy="225" rx="32" ry="36" fill="#0D0008"/>
+      <!-- Pétalos alrededor del ojo izquierdo -->
+      <g fill="#D42B2B">
+        <circle cx="150" cy="180" r="9"/>
+        <circle cx="190" cy="200" r="9"/>
+        <circle cx="195" cy="240" r="9"/>
+        <circle cx="180" cy="270" r="9"/>
+        <circle cx="150" cy="280" r="9"/>
+        <circle cx="120" cy="270" r="9"/>
+        <circle cx="105" cy="240" r="9"/>
+        <circle cx="110" cy="200" r="9"/>
+      </g>
+      <!-- Pétalos alrededor del ojo derecho -->
+      <g fill="#F5C518">
+        <circle cx="250" cy="180" r="9"/>
+        <circle cx="290" cy="200" r="9"/>
+        <circle cx="295" cy="240" r="9"/>
+        <circle cx="280" cy="270" r="9"/>
+        <circle cx="250" cy="280" r="9"/>
+        <circle cx="220" cy="270" r="9"/>
+        <circle cx="205" cy="240" r="9"/>
+        <circle cx="210" cy="200" r="9"/>
+      </g>
+      <!-- Centro ojos -->
+      <circle cx="150" cy="225" r="10" fill="#F5C518"/>
+      <circle cx="250" cy="225" r="10" fill="#D42B2B"/>
+      <!-- Nariz corazón -->
+      <path d="M200 305 C 183 290, 170 300, 182 318 L200 340 L218 318 C 230 300, 217 290, 200 305 Z" fill="#0D0008"/>
+      <!-- Boca con dientes -->
+      <path d="M115 370 Q200 425 285 370 L285 395 Q200 435 115 395 Z" fill="#0D0008"/>
+      <g fill="#FFF8E7">
+        <rect x="130" y="375" width="14" height="22"/>
+        <rect x="150" y="380" width="14" height="24"/>
+        <rect x="170" y="383" width="14" height="24"/>
+        <rect x="190" y="385" width="14" height="24"/>
+        <rect x="210" y="383" width="14" height="24"/>
+        <rect x="230" y="380" width="14" height="24"/>
+        <rect x="250" y="375" width="14" height="22"/>
+      </g>
+      <!-- Pendientes -->
+      <g>
+        <circle cx="68" cy="280" r="8" fill="#F5C518" stroke="#0D0008" stroke-width="2"/>
+        <line x1="68" y1="270" x2="68" y2="260" stroke="#0D0008" stroke-width="2"/>
+        <circle cx="332" cy="280" r="8" fill="#F5C518" stroke="#0D0008" stroke-width="2"/>
+        <line x1="332" y1="270" x2="332" y2="260" stroke="#0D0008" stroke-width="2"/>
+      </g>
+      <!-- Detalles expresivos -->
+      <g stroke="#0D0008" stroke-width="2" fill="none">
+        <path d="M70 320 Q90 360 110 380"/>
+        <path d="M330 320 Q310 360 290 380"/>
+      </g>
+    </svg>
+
+    <span class="hero-badge" data-speed="0.6">MURCIA</span>
+    <span class="hero-stars" data-speed="0.4">★★★★★ 5.549 RESEÑAS</span>
+
+    <!-- Chiles -->
+    <svg class="hero-chile left" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L70 35 Q90 80 80 140 Q70 180 50 185 Q30 180 20 140 Q10 80 30 35 Z" fill="#D42B2B"/>
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L66 32 Q56 34 50 30 Z" fill="#2D6A1F"/>
+    </svg>
+    <svg class="hero-chile right" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L70 35 Q90 80 80 140 Q70 180 50 185 Q30 180 20 140 Q10 80 30 35 Z" fill="#D42B2B"/>
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L66 32 Q56 34 50 30 Z" fill="#2D6A1F"/>
+    </svg>
+
+    <div class="hero-cta">
+      <a href="carta.html" class="btn-cartel btn-amarillo">Ver la carta</a>
+      <a href="#reservas" class="btn-cartel btn-rojo">Reservar mesa</a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MARQUEE
+       ============================================ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-inner">
+      <div class="marquee-track">
+        <span>★ TACOS ★ BURRITOS ★ GUACAMOLE ★ ENCHILADAS ★ MARGARITAS ★ CHILES EN NOGADA ★ MOLE ★ CARNITAS ★</span>
+        <span>★ TACOS ★ BURRITOS ★ GUACAMOLE ★ ENCHILADAS ★ MARGARITAS ★ CHILES EN NOGADA ★ MOLE ★ CARNITAS ★</span>
+        <span>★ TACOS ★ BURRITOS ★ GUACAMOLE ★ ENCHILADAS ★ MARGARITAS ★ CHILES EN NOGADA ★ MOLE ★ CARNITAS ★</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       QUIÉNES SOMOS
+       ============================================ -->
+  <section class="about reveal-section">
+    <div class="about-inner">
+      <div class="about-diagonal"></div>
+      <div class="about-text">
+        <span class="eyebrow-vertical">NUESTRA HISTORIA</span>
+        <h2>
+          <span class="l1">MEXICO</span>
+          <span class="l2">DE VERDAD</span>
+          <span class="l3">EN MURCIA</span>
+        </h2>
+        <!-- EDITAR: texto historia -->
+        <p>La SuFrida nació del amor por la cocina mexicana de verdad. Sin atajos, sin fusiones, sin concesiones. Cada receta es tradicional, cada ingrediente es auténtico, cada plato es un viaje directo a México.</p>
+      </div>
+      <div class="about-stats">
+        <span class="big-num count-up" data-target="5549">0</span>
+        <span class="label">RESEÑAS EN GOOGLE</span>
+        <span class="quote">"Auténtico mexicano en Murcia"</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ESPECIALIDADES — COLLAGE
+       ============================================ -->
+  <section class="especialidades reveal-section">
+    <div class="especialidades-header">
+      <span class="eyebrow-morado">LO QUE NOS DEFINE</span>
+      <h2><span>NUESTROS</span><span>PLATOS</span></h2>
+    </div>
+
+    <div class="collage">
+      <article class="collage-card card-1">
+        <!-- FOTO: tacos -->
+        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&q=80" alt="Tacos auténticos" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;opacity:0.6">
+        <span class="num">01</span>
+        <h3>TACOS</h3>
+      </article>
+
+      <article class="collage-card card-2">
+        <!-- FOTO: guacamole -->
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80" alt="Guacamole" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;opacity:0.6">
+        <span class="num">02</span>
+        <h3>GUACAMOLE</h3>
+      </article>
+
+      <article class="collage-card card-3">
+        <!-- FOTO: burrito -->
+        <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?w=800&q=80" alt="Burritos" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;opacity:0.4">
+        <span class="num">03</span>
+        <h3>BURRITOS</h3>
+      </article>
+
+      <article class="collage-card card-4">
+        <h3>EL PLATO DEL DIA — PREGUNTA AL CAMARERO</h3>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================
+       RESERVAS
+       ============================================ -->
+  <section class="reservas reveal-section" id="reservas">
+    <div class="reservas-inner">
+      <div class="reservas-title">
+        <span class="t1">RESERVA</span>
+        <span class="t2">TU MESA</span>
+      </div>
+
+      <form class="reserva-form" id="reservaForm">
+        <div class="field-cartel f-fecha">
+          <label for="fecha">FECHA</label>
+          <input type="date" id="fecha" name="fecha" required />
+        </div>
+        <div class="field-cartel f-hora">
+          <label for="hora">HORA</label>
+          <select id="hora" name="hora" required>
+            <option value="">Selecciona</option>
+            <option>13:00</option><option>13:30</option>
+            <option>14:00</option><option>14:30</option>
+            <option>15:00</option><option>15:30</option>
+            <option>19:30</option><option>20:00</option>
+            <option>20:30</option><option>21:00</option>
+            <option>21:30</option><option>22:00</option>
+            <option>22:30</option><option>23:00</option>
+          </select>
+        </div>
+        <div class="field-cartel f-personas">
+          <label for="personas">PERSONAS</label>
+          <select id="personas" name="personas" required>
+            <option value="">Selecciona</option>
+            <option>1 persona</option>
+            <option>2 personas</option>
+            <option>3 personas</option>
+            <option>4 personas</option>
+            <option>5 personas</option>
+            <option>6 personas</option>
+            <option>7 personas</option>
+            <option>8 personas</option>
+            <option>9 personas</option>
+            <option>10+ personas</option>
+          </select>
+        </div>
+        <div class="field-cartel f-nombre">
+          <label for="nombre">NOMBRE</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        </div>
+        <!-- DEMO: conectar con Formspree cuando cliente confirme -->
+        <button type="submit" class="btn-reserva">¡RESERVAR AHORA!</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <h3>¡RESERVA CONFIRMADA!</h3>
+      <div class="modal-data" id="modalData"></div>
+      <p style="color: var(--color-crema); opacity: 0.6; font-size: 13px; margin-top: 16px;">Te esperamos en La SuFrida. ¡Salud! 🌶️</p>
+    </div>
+  </div>
+
+  <!-- ============================================
+       PIZARRA DEL DÍA
+       ============================================ -->
+  <section class="pizarra reveal-section">
+    <div class="pizarra-inner">
+      <div class="pizarra-title">HOY EN LA SUFRIDA</div>
+      <div class="pizarra-line"></div>
+      <ul class="pizarra-list">
+        <!-- EDITAR: platos del día -->
+        <li class="pizarra-item">
+          <span class="name">Tacos al pastor</span>
+          <span class="price">3,50€</span>
+        </li>
+        <li class="pizarra-item">
+          <span class="name">Enchiladas verdes</span>
+          <span class="price">11€</span>
+        </li>
+        <li class="pizarra-item">
+          <span class="name">Guacamole casero</span>
+          <span class="price">7€</span>
+        </li>
+        <li class="pizarra-item">
+          <span class="name">Margarita clásica</span>
+          <span class="price">8€</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================
+       HORARIOS
+       ============================================ -->
+  <section class="horarios reveal-section" id="horarios">
+    <div class="horarios-inner">
+      <div class="horarios-table-wrap">
+        <h2 class="horarios-title">CUÁNDO ESTAMOS</h2>
+        <div class="horarios-table">
+          <div class="horarios-row">
+            <span class="day">Lunes</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+          <div class="horarios-row">
+            <span class="day">Martes</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+          <div class="horarios-row">
+            <span class="day">Miércoles</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+          <div class="horarios-row">
+            <span class="day">Jueves</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+          <div class="horarios-row">
+            <span class="day">Viernes</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+          <div class="horarios-row">
+            <span class="day">Sábado</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+          <div class="horarios-row">
+            <span class="day">Domingo</span>
+            <span class="hours">13:00 – 16:00 · 19:30 – 23:30</span>
+          </div>
+        </div>
+      </div>
+      <div class="horarios-vertical">ABIERTO TODOS LOS DIAS</div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CARTA + QR
+       ============================================ -->
+  <section class="carta-qr reveal-section">
+    <div class="carta-qr-inner">
+      <div class="carta-qr-text">
+        <span class="eyebrow">NUESTRA CARTA COMPLETA</span>
+        <h2>TODO EL SABOR DE MÉXICO</h2>
+        <p>Tacos, burritos, enchiladas, postres caseros y mucho más. Descúbrelo todo en nuestra carta.</p>
+        <a href="carta.html" class="btn-cartel btn-amarillo">VER CARTA →</a>
+      </div>
+      <div class="qr-frame-gradient">
+        <div class="qr-frame-inner">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://lasufrida.es/carta.html&bgcolor=FFF8E7&color=0D0008" alt="Código QR carta" />
+          <p>Escanea para ver la carta</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACTO
+       ============================================ -->
+  <section class="contacto reveal-section" id="contacto">
+    <svg class="contacto-corner-chile tl" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L70 35 Q90 80 80 140 Q70 180 50 185 Q30 180 20 140 Q10 80 30 35 Z" fill="#D42B2B"/>
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L66 32 Q56 34 50 30 Z" fill="#2D6A1F"/>
+    </svg>
+    <svg class="contacto-corner-chile br" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L70 35 Q90 80 80 140 Q70 180 50 185 Q30 180 20 140 Q10 80 30 35 Z" fill="#D42B2B"/>
+      <path d="M50 30 Q44 20 50 12 Q60 8 66 18 L66 32 Q56 34 50 30 Z" fill="#2D6A1F"/>
+    </svg>
+
+    <div class="contacto-inner">
+      <div class="contacto-header">
+        <h2>DÓNDE ESTAMOS</h2>
+      </div>
+      <div class="contacto-grid">
+        <div class="contacto-map">
+          <iframe src="https://www.google.com/maps?q=C.+José+García+Martínez,+2,+30005+Murcia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa La SuFrida"></iframe>
+        </div>
+        <div class="contacto-info">
+          <span class="label">DIRECCIÓN</span>
+          <p class="address">C. José García Martínez, 2<br/>30005 Murcia</p>
+          <span class="label">TELÉFONO</span>
+          <a href="tel:652566050" class="phone-big">652 566 050</a>
+          <span class="label">HORARIO</span>
+          <p class="address">Todos los días<br/>13:00 – 16:00 · 19:30 – 23:30</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="site-footer">
+    <div class="footer-watermark">LA SUFRIDA</div>
+    <div class="footer-inner">
+      <div class="footer-logo">LA SUFRIDA</div>
+      <div class="footer-links">
+        <a href="carta.html">Carta</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="tel:652566050">652 566 050</a>
+      </div>
+      <p class="footer-copy">© 2026 La SuFrida · Restaurante Mexicano · Murcia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
